@@ -1,0 +1,89 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sunshine Inn · Reservations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f7f4eb;color:#143d39;font:15px/1.5 Arial,sans-serif}header,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,main,footer{width:min(1150px,92%);margin:auto}header{padding:22px 0}strong,h1,h2,h3{font:normal 30px Georgia;margin:0;letter-spacing:-.04em}strong{display:flex;align-items:center;gap:10px}strong:before{content:'';width:40px;height:21px;background:repeating-conic-gradient(from -90deg at bottom,#bb792d 0deg 4deg,transparent 4deg 10deg);border-radius:40px 40px 0 0;border-bottom:2px solid #bb792d}
+button,input,select{font:inherit;color:inherit;border:1px solid #c9d0c7;background:transparent;padding:10px 14px;border-radius:7px}button{cursor:pointer;font-weight:600}button:hover,button[aria-current=true],.primary{background:#164b43;color:white;border-color:#164b43}.primary:hover{background:#256458}nav button{border-color:transparent;font-size:14px}small,label,summary{font-size:12px;font-weight:bold;letter-spacing:.05em}small{letter-spacing:.17em;text-transform:uppercase;color:#966025}summary{cursor:pointer}input,select{display:block;background:#fffef9;width:100%;margin:6px 0 12px;font-size:16px;font-weight:400;min-width:0}
+.hero{position:relative;overflow:hidden;background:#0c3634;color:#fff9e6;border-radius:16px;padding:48px 5%;isolation:isolate}.hero svg{position:absolute;right:0;bottom:0;height:100%;z-index:-1}.hero small,em{color:#ffcb82}h1{font-size:clamp(46px,5.6vw,80px);line-height:1;margin-top:18px}
+.layout{display:grid;grid-template-columns:1.65fr 1fr;gap:3%;margin-top:32px;align-items:start}.panel,dialog{background:#fffdf7;color:inherit;padding:26px;border:1px solid #dfded2;border-radius:15px;min-width:0}aside{background:#ebe9d9!important;position:sticky;top:15px}.fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}h3{font-size:23px}.row{border-top:1px solid #d9d9ca;padding:18px 0}.choices{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.choices button{padding:8px 15px;font-size:14px}.chosen{background:#164b43;color:#fff}button:disabled{opacity:.45;cursor:default;text-decoration:line-through;background:none;color:inherit}p{color:#536961;margin:10px 0 18px}aside button.primary,form .primary{width:100%;margin-top:12px}dialog{width:min(500px,94%);max-height:92dvh}dialog::backdrop{background:#031c1bcc}footer{padding:40px 0;font-size:13px}a{color:inherit}button.remove{border:0;text-decoration:underline;font-size:13px;padding:4px}#pages{margin:28px 0}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:12px 6px;border-bottom:1px solid #deded1}.scroll{overflow:auto}td{white-space:nowrap}dialog .line{margin-bottom:12px}output{display:block;color:#913f20}.money{font-variant-numeric:tabular-nums}form{margin-top:18px}
+@media(max-width:850px){.layout{grid-template-columns:1fr;gap:16px}.hero svg{right:-15%;opacity:.55}.panel{padding:18px}nav{gap:2px}nav button{padding:9px}.fields{gap:6px;grid-template-columns:repeat(2,minmax(0,1fr))}input{padding:9px 4px;font-size:14px}.hero{padding:34px 6%}.hero h1{text-shadow:0 2px 15px #093735}aside{position:static}}
+@media print{body>*:not(dialog),dialog button{display:none!important}dialog{position:static;max-height:none;width:100%;border:0}dialog::backdrop{background:white}}
+</style>
+<header><strong>Sunshine Inn</strong><nav><button onclick="page(0)">Book a stay</button><button onclick="page(1)">Reservations</button><button onclick="page(2)">Staff demo</button></nav></header>
+<main><div class="hero"><small>Sunshine Inn · Booking demo</small><h1>Plan your <em>stay.</em></h1>
+<svg viewBox="0 0 600 240" aria-hidden="true"><defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#205751"/><stop offset="1" stop-color="#f4b46c"/></linearGradient><pattern id="waves" width="75" height="11" patternUnits="userSpaceOnUse"><path d="M0 2h37M46 7h18" stroke="#e6d29d" opacity=".5"/></pattern><g id="arch"><path fill="#e3a869" fill-rule="evenodd" d="M0 0H85V151H0Z M11 151V70a32 32 0 0 1 64 0V151Z"/><path fill="#985c39" d="M11 151V70q0-32 32-32Q19 44 19 70V151Z"/></g></defs>
+<path fill="url(#sky)" d="M63 240Q115 -30 390 -35H600V240Z"/><circle cx="320" cy="97" r="56" fill="#ffe0a2"/><path fill="#62775b" d="M55 202Q161 66 264 140T600 64V233H55Z"/><path fill="#27564a" d="M50 208Q192 197 348 131T600 110V220H50Z"/><path fill="#17706a" d="M60 180H600V240H60Z"/><path fill="url(#waves)" d="M60 180H600V240H60Z"/><path fill="#ffce87" d="M299 183h44l-56 53h-47Z" opacity=".55"/>
+<g transform="translate(392 32)"><use href="#arch"/><use href="#arch" x="84"/><use href="#arch" x="168"/><path fill="#fbd49b" d="M-8 -9h230V0H-8ZM-14 151h240v10H-14ZM-30 167h256v10H-30Z"/></g>
+<path fill="#0c3634" d="M0 240V0h208Q99 82 150 172Q203 190 216 240Z"/><g fill="#113e38"><ellipse cx="195" cy="144" rx="13" ry="69"/><ellipse cx="221" cy="165" rx="10" ry="48"/><path d="M85 240Q160 155 276 240Z"/></g></svg></div>
+<div id="pages"></div></main>
+<footer class="line"><span>Portfolio demo · Bookings stay in this browser. No real payments.</span><a href="https://luthfil-afi.breezyhen8192.chatgpt.site/#sunshine-inn">Back to portfolio ↗</a></footer>
+<dialog id="modal"></dialog>
+<script>
+const $=id=>document.getElementById(id),box=$('pages'),modal=$('modal'),key='sunshine-v1'
+const seed=[['Single',80,1,[98,99,101]],['Double',120,2,[102,103,104,105]],['Suite',180,4,[201,202,203,204,205]],['Luxury',350,6,[301,302,303,304]]]
+let {rooms,orders}=JSON.parse(localStorage.getItem(key)||'null')||{rooms:seed.flatMap(([type,rate,cap,ids])=>ids.map(id=>({id,type,rate,cap}))),orders:[]}
+let cart=[],view=0
+const money=n=>'RM '+n.toFixed(2),sum=(xs,k)=>xs.reduce((a,x)=>a+x[k],0)
+const day=n=>{let d=new Date();d.setDate(d.getDate()+n);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
+let start=day(1),end=day(3),guests=1
+const nights=()=> (Date.parse(end)-Date.parse(start))/86400000
+const booked=()=>orders.flatMap(o=>o.items.filter(x=>!x.cancelled))
+const free=(id,a,b)=>!booked().some(x=>x.id===id&&a<x.end&&b>x.start)
+const line=(a,b)=>'<div class="line"><span>'+a+'</span><span class="money">'+b+'</span></div>'
+function save(){localStorage.setItem(key,JSON.stringify({rooms,orders}))}
+function show(title,body){modal.innerHTML='<div class="line"><h2>'+title+'</h2><button aria-label="Close" onclick="modal.close()">×</button></div>'+body;if(!modal.open)modal.showModal()}
+function page(i){
+ view=i
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-current',i===j))
+ if(i===1)return historyPage()
+ if(i===2)return staff()
+ box.innerHTML=`<div class="layout"><div class="panel"><h2>Choose a room</h2><div class="fields"><label>Check-in<input type="date" value="${start}" min="${day(0)}" onchange="start=this.value;page(0)"></label><label>Check-out<input type="date" value="${end}" min="${start}" onchange="end=this.value;page(0)"></label></div><label>Guests for this room<select onchange="guests=+this.value;page(0)">${Array.from({length:Math.max(6,...rooms.map(r=>r.cap))},(_,i)=>'<option '+(guests===i+1?'selected':'')+'>'+(i+1)+'</option>').join('')}</select></label><p>Select a room number to add it to your stay.</p><div id="list"></div></div><aside class="panel"><small>Your itinerary</small><h2 style="margin:10px 0">Stay summary</h2><div id="bill"></div></aside></div>`
+ $('list').innerHTML=!(nights()>0&&start>=day(0))?'<output>Choose a valid stay with check-out after check-in.</output>':[...new Set(rooms.map(r=>r.type+' · '+r.cap+' guests · '+money(r.rate)))].map(group=>{
+ const rs=rooms.filter(r=>group===r.type+' · '+r.cap+' guests · '+money(r.rate)),r=rs[0]
+ return '<div class="row">'+line('<h3>'+r.type+'</h3>',money(r.rate)+' / night')+'Sleeps '+r.cap+'<div class="choices">'+rs.map(x=>{
+ let added=cart.some(c=>c.id===x.id),why=x.off?'Maintenance':!free(x.id,start,end)?'Booked':guests>x.cap?'Too small':''
+ return '<button class="'+(added?'chosen':'')+'" '+(!added&&why?'disabled':'')+' onclick="pick('+x.id+')">'+x.id+(added?' ✓':why?' · '+why:'')+'</button>'}).join('')+'</div></div>'}).join('')
+ $('bill').innerHTML=cart.length?cart.map((x,i)=>'<div class="row">'+line(x.type+' · '+x.id,money(x.cost))+'<p>'+x.start+' → '+x.end+'<br>'+x.guests+' guest(s) · '+x.n+' night(s)</p><button class="remove" onclick="pick('+x.id+')">Remove</button></div>').join('')+line('Subtotal',money(sum(cart,'cost')))+'<button class="primary" onclick="checkout()">Continue to checkout →</button>':'<p>Choose one or more rooms. You can set different dates and guest counts for each.</p>'
+}
+function pick(id){let r=rooms.find(x=>x.id===id);if(cart.some(x=>x.id===id))cart=cart.filter(x=>x.id!==id);else cart.push({...r,start,end,guests,n:nights(),cost:nights()*r.rate});page(0)}
+function checkout(){
+ show('Checkout',`<p>Use a fictional name. Payment is simulated.</p><form id="pay"><label>Guest name<input id="guest" required pattern=".*\\S.*" maxlength="50" value="Alex Tan"></label><div class="fields"><label>Age<input id="age" type="number" min="1" max="120" required value="25"></label><label>Promo code<input id="promo" placeholder="Optional"></label></div><p>Guests aged 60+ save 20%. Use DISCORD for an extra 10%.</p><div id="totals"></div><label>Cash received (RM)<input id="cash" type="number" step=".01" required></label><button type="button" id="exact">Use exact amount</button><button class="primary">Confirm demo booking</button><output id="error"></output></form>`)
+ const total=sum(cart,'cost')
+ let due,percent
+ function calc(){
+ percent=(+$('age').value>=60?20:0)+($('promo').value==='DISCORD'?10:0)
+ due=total*(100-percent)/100
+ $('cash').min=due.toFixed(2)
+ $('totals').innerHTML=line('Subtotal',money(total))+line('Discount · '+percent+'%',money(total-due))+line('<b>Total</b>',money(due))+line('Change',money(Math.max(0,+$('cash').value-due)))
+ }
+ calc();$('pay').oninput=calc;$('exact').onclick=()=>{$('cash').value=due.toFixed(2);calc()}
+ $('pay').onsubmit=e=>{
+ e.preventDefault()
+ if(cart.some(x=>!free(x.id,x.start,x.end)||x.start<day(0)))return $('error').textContent='Availability changed. Please reselect your rooms.'
+ let order={ref:'SI-'+Date.now().toString(36).toUpperCase(),name:$('guest').value.trim(),percent,due,cash:+$('cash').value,items:cart.map(x=>({...x,net:x.cost*(100-percent)/100}))}
+ orders.unshift(order);cart=[];save();page(1);receipt(0)
+ }
+}
+function receipt(i){
+ const o=orders[i]
+ show('Sunshine Inn','<small>Demo receipt · '+o.ref+'</small><p id="who"></p>'+o.items.map(x=>'<div class="row">'+line(x.type+' '+x.id+(x.cancelled?' · Cancelled':''),money(x.cost))+x.start+' → '+x.end+' · '+x.guests+' guest(s)</div>').join('')+line('Subtotal',money(sum(o.items,'cost')))+line('Discount · '+o.percent+'%',money(sum(o.items,'cost')-o.due))+line('Original total',money(o.due))+line('Cash',money(o.cash))+line('Change',money(o.cash-o.due))+line('Cancelled value',money(sum(o.items.filter(x=>x.cancelled),'net')))+'<button onclick="window.print()">Print receipt</button>')
+ $('who').textContent=o.name
+}
+function historyPage(){
+ box.innerHTML='<div class="panel"><h2>Reservations</h2><p>Bookings saved on this device</p>'+(orders.length?orders.map((o,i)=>'<div class="row">'+line('<b>'+o.ref+'</b>','<button onclick="receipt('+i+')">View receipt</button>')+o.items.map((x,j)=>line(x.type+' '+x.id+' · '+x.start+' → '+x.end+' · '+money(x.net),x.cancelled?'Cancelled':'<button class="remove" onclick="cancelRoom('+i+','+j+')">Cancel room</button>')).join('')+'</div>').join(''):'<button onclick="page(0)">Book your first stay →</button>')+'</div>'
+}
+function cancelRoom(i,j){if(confirm('Cancel this room and remove its revenue?')){orders[i].items[j].cancelled=true;save();historyPage()}}
+function staff(){
+ box.innerHTML='<div class="panel">'+line('<h2>Room management</h2>','<button onclick="editRoom()">+ Add room</button>')+'<p>Net revenue from active reservations · '+money(sum(booked(),'net'))+'<br>Use Reservations to review or cancel individual rooms.</p><div class="scroll"><table><tr><th>Room</th><th>Guests</th><th>Rate</th><th>Revenue</th><th>Status</th><th>Actions</th></tr>'+rooms.map(r=>'<tr><td>'+r.id+' · '+r.type+'</td><td>'+r.cap+'</td><td>'+money(r.rate)+'</td><td>'+money(sum(booked().filter(x=>x.id===r.id),'net'))+'</td><td><button onclick="toggleRoom('+r.id+')">'+(r.off?'Reopen':'Set maintenance')+'</button></td><td><button onclick="editRoom('+r.id+')">Edit</button> <button onclick="dropRoom('+r.id+')">Delete</button></td></tr>').join('')+'</table></div></div>'
+}
+function busy(id){if(booked().some(x=>x.id===id&&x.end>day(0))||cart.some(x=>x.id===id)){alert('This room is reserved or in the itinerary. Remove it first.');return true}}
+function toggleRoom(id){let r=rooms.find(x=>x.id===id);if(!busy(id)){r.off=!r.off;save();staff()}}
+function dropRoom(id){if(!busy(id)&&confirm('Delete room '+id+'?')){rooms=rooms.filter(x=>x.id!==id);save();staff()}}
+function editRoom(id){
+ if(id&&busy(id))return
+ let r=rooms.find(x=>x.id===id)||{type:'Double',cap:2,rate:120}
+ show(id?'Edit room':'New room',`<form id="edit"><label>Room number<input required type="number" min="1" max="9999" id="num" value="${id||''}" ${id?'readonly':''}></label><label>Room type<select id="kind">${seed.map(([t])=>'<option '+(t===r.type?'selected':'')+'>'+t+'</option>').join('')}</select></label><label>Capacity<input type="number" required min="1" max="30" id="cap" value="${r.cap}"></label><label>Nightly rate (RM)<input type="number" required min="1" max="99999" id="rate" value="${r.rate}"></label><button class="primary">Save room</button></form>`)
+ $('edit').onsubmit=e=>{e.preventDefault();if(!id&&rooms.some(x=>x.id===+$('num').value))return alert('Room number already exists.')
+ Object.assign(r,{id:+$('num').value,type:$('kind').value,cap:+$('cap').value,rate:+$('rate').value});if(!id)rooms.push(r);save();modal.close();staff()}
+}
+addEventListener('storage',e=>{if(e.key===key)location.reload()})
+page(0)
+</script></html>
